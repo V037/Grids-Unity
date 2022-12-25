@@ -35,7 +35,7 @@ public class Triggascr2 : MonoBehaviour
                 currentJoints.Add(gridPrototype.currentPlaceableObject.AddComponent<FixedJoint>());
                 currentJoints[i].connectedBody = currentCollisions[i];
                 //currentCollisions[i].isKinematic = false;
-                currentCollisions[i].useGravity = true;
+                //currentCollisions[i].useGravity = true;
             }
         }
     }
